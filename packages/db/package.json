@@ -13,9 +13,9 @@
     "gen:types": "supabase gen types typescript --local > src/database.generated.ts"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.47.12"
+    "@supabase/supabase-js": "^2.104.1"
   },
   "devDependencies": {
-    "typescript": "^5.7.3"
+    "typescript": "^6.0.3"
   }
 }
